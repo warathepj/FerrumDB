@@ -1,40 +1,40 @@
 ## Dev Checklist: สร้าง Key-Value Database ด้วย Rust
 
 ### 1. ตั้งค่าโปรเจกต์
-- [ ] ติดตั้ง Rust ผ่าน `rustup`
-- [ ] สร้างโปรเจกต์: `cargo new rust-db`
-- [ ] ตั้งค่า Git และเพิ่ม `.gitignore`
-- [ ] แยกโฟลเดอร์ `src/`, `tests/`, `data/`
-- [ ] เพิ่ม dependencies ที่จำเป็น: `anyhow`, `thiserror`, `serde`, `serde_json`
-- [ ] ตั้งค่า formatter และ linter: `cargo fmt`, `cargo clippy`
+- [x] ติดตั้ง Rust ผ่าน `rustup`
+- [x] สร้างโปรเจกต์: `cargo new rust-db`
+- [x] ตั้งค่า Git และเพิ่ม `.gitignore`
+- [x] แยกโฟลเดอร์ `src/`, `tests/`, `data/`
+- [x] เพิ่ม dependencies ที่จำเป็น: `anyhow`, `thiserror`, `serde`, `serde_json`
+- [x] ตั้งค่า formatter และ linter: `cargo fmt`, `cargo clippy`
 
 ### 2. ออกแบบ API ขั้นต้น
-- [ ] กำหนดชนิดข้อมูล `Database`
-- [ ] ใช้ `HashMap<String, String>` เป็น storage ใน memory
-- [ ] สร้างเมธอด `new()`
-- [ ] สร้างเมธอด `set(key, value)`
-- [ ] สร้างเมธอด `get(key)`
-- [ ] สร้างเมธอด `delete(key)`
-- [ ] สร้างเมธอด `exists(key)`
-- [ ] สร้างเมธอด `len()`
-- [ ] ระบุพฤติกรรมเมื่อไม่พบ key ให้ชัดเจน
+- [x] กำหนดชนิดข้อมูล `Database`
+- [x] ใช้ `HashMap<String, String>` เป็น storage ใน memory
+- [x] สร้างเมธอด `new()`
+- [x] สร้างเมธอด `set(key, value)`
+- [x] สร้างเมธอด `get(key)`
+- [x] สร้างเมธอด `delete(key)`
+- [x] สร้างเมธอด `exists(key)`
+- [x] สร้างเมธอด `len()`
+- [x] ระบุพฤติกรรมเมื่อไม่พบ key ให้ชัดเจน
 
 ### 3. เขียน Unit Tests
-- [ ] ทดสอบสร้าง database เปล่า
-- [ ] ทดสอบ `SET` แล้ว `GET` ได้ค่าถูกต้อง
-- [ ] ทดสอบเขียนทับ key เดิม
-- [ ] ทดสอบลบ key
-- [ ] ทดสอบอ่าน key ที่ไม่มี
-- [ ] ทดสอบ key หรือ value เป็นข้อความว่าง
-- [ ] รัน `cargo test` ให้ผ่านทั้งหมด
+- [x] ทดสอบสร้าง database เปล่า
+- [x] ทดสอบ `SET` แล้ว `GET` ได้ค่าถูกต้อง
+- [x] ทดสอบเขียนทับ key เดิม
+- [x] ทดสอบลบ key
+- [x] ทดสอบอ่าน key ที่ไม่มี
+- [x] ทดสอบ key หรือ value เป็นข้อความว่าง
+- [x] รัน `cargo test` ให้ผ่านทั้งหมด
 
 ### 4. สร้าง Command Model
-- [ ] สร้าง enum `Command`
-- [ ] รองรับ `Set { key, value }`
-- [ ] รองรับ `Delete { key }`
-- [ ] กำหนดรูปแบบข้อมูลที่จะบันทึกลงไฟล์
-- [ ] ทำให้ `Command` รองรับ `Serialize` และ `Deserialize`
-- [ ] ทดสอบ serialize และ deserialize
+- [x] สร้าง enum `Command`
+- [x] รองรับ `Set { key, value }`
+- [x] รองรับ `Delete { key }`
+- [x] กำหนดรูปแบบข้อมูลที่จะบันทึกลงไฟล์
+- [x] ทำให้ `Command` รองรับ `Serialize` และ `Deserialize`
+- [x] ทดสอบ serialize และ deserialize
 
 ตัวอย่างโครงสร้าง:
 

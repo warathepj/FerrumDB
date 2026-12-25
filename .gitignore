@@ -1,0 +1,3 @@
+/rust-db/target/
+/rust-db/data/
+*.log
